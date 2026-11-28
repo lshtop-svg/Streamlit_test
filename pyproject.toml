@@ -1,5 +1,6 @@
 [project]
 name = "workspace"
+
 version = "0.1.0"
 description = "docent bot"
 readme = "README.md"
